@@ -3,7 +3,7 @@ title: HTML Standard
 source: https://html.spec.whatwg.org/
 snapshot: https://html.spec.whatwg.org/commit-snapshots/877d6146487f15b15bc8dd0e3c625063a37b456a/
 retrieved: 2026-10-10
-converted: 2026-10-10
+converted: 2026-12-02
 author: WHATWG
 license: CC BY 4.0
 tags:
@@ -18,7 +18,7 @@ tags:
 > 
 > Copyright © WHATWG (Apple, Google, Mozilla, Microsoft). Licensed under the [Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/).
 > 
-> Changes: converted automatically from HTML to Markdown with mdVü on 2026-10-10; the WHATWG logo and the MDN browser-support boxes were removed, notes, warnings and examples became callouts, relative links and image addresses were made absolute, and links between the HTML, DOM and Infra standards point to the local copies.
+> Changes: converted automatically from HTML to Markdown with mdVü on 2026-12-02; the WHATWG logo and the MDN browser-support boxes were removed, notes, warnings and examples became callouts, relative links and image addresses were made absolute, and links between the HTML, DOM and Infra standards point to the local copies.
 
 Living Standard — Last Updated 9 October 2026
 
@@ -1195,8 +1195,8 @@ Living Standard — Last Updated 9 October 2026
        8. [13.2.8 Speculative HTML parsing](#1328-speculative-html-parsing)
        9. [13.2.9 Coercing an HTML DOM into an infoset](#1329-coercing-an-html-dom-into-an-infoset)
        10. [13.2.10 An introduction to error handling and strange cases in the parser](#13210-an-introduction-to-error-handling-and-strange-cases-in-the-parser)
-           1. [13.2.10.1 Misnested tags: <b><i></b></i>](#132101-misnested-tags)
-           2. [13.2.10.2 Misnested tags: <b><p></b></p>](#132102-misnested-tags)
+           1. [13.2.10.1 Misnested tags: \<b>\<i>\</b>\</i>](#132101-misnested-tags-bibi)
+           2. [13.2.10.2 Misnested tags: \<b>\<p>\</b>\</p>](#132102-misnested-tags-bpbp)
            3. [13.2.10.3 Unexpected markup in tables](#132103-unexpected-markup-in-tables)
            4. [13.2.10.4 Scripts that modify the page as it is being parsed](#132104-scripts-that-modify-the-page-as-it-is-being-parsed)
            5. [13.2.10.5 The execution of scripts that are moving across multiple documents](#132105-the-execution-of-scripts-that-are-moving-across-multiple-documents)
@@ -3296,7 +3296,7 @@ The following features are defined in Battery Status API: [\[BATTERY\]](#referen
 
 Media Queries
 
-Implementations must support Media Queries. The [<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition) feature is defined therein. [\[MQ\]](#references)
+Implementations must support Media Queries. The [\<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition) feature is defined therein. [\[MQ\]](#references)
 
 CSS modules
 
@@ -3354,7 +3354,7 @@ The following features are defined in CSS Logical Properties: [\[CSSLOGICAL\]](#
 
 The following terms and features are defined in CSS Color: [\[CSSCOLOR\]](#references)
 - [named color](https://drafts.csswg.org/css-color/#named-color)
-- [<color>](https://drafts.csswg.org/css-color/#typedef-color)
+- [\<color>](https://drafts.csswg.org/css-color/#typedef-color)
 - The ['color'](https://drafts.csswg.org/css-color/#the-color-property) property
 - The ['currentcolor'](https://drafts.csswg.org/css-color/#valdef-color-currentcolor) value
 - [opaque black](https://drafts.csswg.org/css-color/#opaque-black)
@@ -3364,8 +3364,8 @@ The following terms and features are defined in CSS Color: [\[CSSCOLOR\]](#refer
 - ['display-p3'](https://drafts.csswg.org/css-color/#valdef-color-display-p3) color space
 - ['display-p3-linear'](https://drafts.csswg.org/css-color/#display-p3-linear-space) color space
 - ['relative-colorimetric'](https://drafts.csswg.org/css-color-5/#valdef-color-profile-rendering-intent-relative-colorimetric) rendering intent
-- [parse a CSS <color> value](https://drafts.csswg.org/css-color/#parse-a-css-color-value)
-- [serialize a CSS <color> value](https://drafts.csswg.org/css-color/#serializing-color-values) including [HTML-compatible serialization is requested](https://drafts.csswg.org/css-color/#color-serialization-html-compatible-serialization-is-requested)
+- [parse a CSS \<color> value](https://drafts.csswg.org/css-color/#parse-a-css-color-value)
+- [serialize a CSS \<color> value](https://drafts.csswg.org/css-color/#serializing-color-values) including [HTML-compatible serialization is requested](https://drafts.csswg.org/css-color/#color-serialization-html-compatible-serialization-is-requested)
 - [Converting Colors](https://drafts.csswg.org/css-color/#color-conversion)
 - ['color()'](https://drafts.csswg.org/css-color/#color-function)
 
@@ -3530,7 +3530,7 @@ The following features are defined in CSS Writing Modes: [\[CSSWM\]](#references
 The following features are defined in CSS Basic User Interface: [\[CSSUI\]](#references)
 - The ['outline'](https://drafts.csswg.org/css-ui/#outline) property
 - The ['cursor'](https://drafts.csswg.org/css-ui/#cursor) property
-- The ['appearance'](https://drafts.csswg.org/css-ui/#appearance-switching) property, its [<compat-auto>](https://drafts.csswg.org/css-ui/#typedef-appearance-compat-auto) non-terminal value type, its ['textfield'](https://drafts.csswg.org/css-ui/#valdef-appearance-textfield) value, and its ['menulist-button'](https://drafts.csswg.org/css-ui/#valdef-appearance-menulist-button) value.
+- The ['appearance'](https://drafts.csswg.org/css-ui/#appearance-switching) property, its [\<compat-auto>](https://drafts.csswg.org/css-ui/#typedef-appearance-compat-auto) non-terminal value type, its ['textfield'](https://drafts.csswg.org/css-ui/#valdef-appearance-textfield) value, and its ['menulist-button'](https://drafts.csswg.org/css-ui/#valdef-appearance-menulist-button) value.
 - The ['field-sizing'](https://drafts.csswg.org/css-ui/#field-sizing) property, and its ['content'](https://drafts.csswg.org/css-ui/#valdef-field-sizing-content) value.
 - The concept [widget](https://drafts.csswg.org/css-ui/#widget)
 - The concept [native appearance](https://drafts.csswg.org/css-ui/#native-appearance)
@@ -3591,7 +3591,7 @@ The following features and terms are defined in CSS Syntax: [\[CSSSYNTAX\]](#ref
 - [component value](https://drafts.csswg.org/css-syntax/#component-value)
 - [style rule](https://drafts.csswg.org/css-syntax/#style-rule)
 - [environment encoding](https://drafts.csswg.org/css-syntax/#environment-encoding)
-- [<whitespace-token>](https://drafts.csswg.org/css-syntax/#typedef-whitespace-token)
+- [\<whitespace-token>](https://drafts.csswg.org/css-syntax/#typedef-whitespace-token)
 
 The following terms are defined in Selectors: [\[SELECTORS\]](#references)
 - [`<selector-list>`](https://drafts.csswg.org/selectors/#typedef-selector-list)
@@ -3607,7 +3607,7 @@ The following terms are defined in Selectors: [\[SELECTORS\]](#references)
 - [scoping root](https://drafts.csswg.org/selectors/#scoping-root)
 
 The following features are defined in CSS Values and Units: [\[CSSVALUES\]](#references)
-- [<length>](https://drafts.csswg.org/css-values/#lengths)
+- [\<length>](https://drafts.csswg.org/css-values/#lengths)
 - The ['em'](https://drafts.csswg.org/css-values/#em) unit
 - The ['ex'](https://drafts.csswg.org/css-values/#ex) unit
 - The ['vw'](https://drafts.csswg.org/css-values/#vw) unit
@@ -3642,7 +3642,7 @@ The following terms are defined in the CSS Cascading and Inheritance: [\[CSSCASC
 - [Transition Origin](https://drafts.csswg.org/css-cascade/#cascade-origin-transition)
 - [initial value](https://drafts.csswg.org/css-cascade/#initial-value)
 - [`@scope`](https://drafts.csswg.org/css-cascade-6/#at-ruledef-scope) rule
-- [<scope-start>](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start)
+- [\<scope-start>](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start)
 
 The [`CanvasRenderingContext2D`](#41251-the-2d-rendering-context) object's use of fonts depends on the features described in the CSS Fonts and Font Loading specifications, including in particular `FontFace` objects and the [font source](https://drafts.csswg.org/css-font-loading/#font-source) concept. [\[CSSFONTS\]](#references) [\[CSSFONTLOAD\]](#references)
 
@@ -4000,13 +4000,13 @@ The following features are defined in the SVG 2 specification: [\[SVG\]](#refere
 Filter Effects
 
 The following features are defined in Filter Effects: [\[FILTERS\]](#references)
-- [<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list)
+- [\<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list)
 
 Compositing
 
 The following features are defined in Compositing and Blending: [\[COMPOSITE\]](#references)
-- [<blend-mode>](https://drafts.csswg.org/compositing/#ltblendmodegt)
-- [<composite-mode>](https://drafts.csswg.org/compositing/#compositemode)
+- [\<blend-mode>](https://drafts.csswg.org/compositing/#ltblendmodegt)
+- [\<composite-mode>](https://drafts.csswg.org/compositing/#compositemode)
 - [source-over](https://drafts.csswg.org/compositing/#porterduffcompositingoperators_srcover)
 - [copy](https://drafts.csswg.org/compositing/#porterduffcompositingoperators_src)
 
@@ -9530,7 +9530,7 @@ The `blocking` attribute is a [blocking attribute](#258-blocking-attributes). It
 
 ---
 
-The `color` attribute is used with the `mask-icon` link type. The attribute must only be specified on [`link`](#424-the-link-element) elements that have a [`rel`](#424-the-link-element) attribute that contains the `mask-icon` keyword. The value must be a string that matches the CSS [<color>](https://drafts.csswg.org/css-color/#typedef-color) production, defining a suggested color that user agents can use to customize the display of the icon that the user sees when they pin your site.
+The `color` attribute is used with the `mask-icon` link type. The attribute must only be specified on [`link`](#424-the-link-element) elements that have a [`rel`](#424-the-link-element) attribute that contains the `mask-icon` keyword. The value must be a string that matches the CSS [\<color>](https://drafts.csswg.org/css-color/#typedef-color) production, defining a suggested color that user agents can use to customize the display of the icon that the user sees when they pin your site.
 
 > [!note]
 > This specification does not have any user agent requirements for the [`color`](#424-the-link-element) attribute.
@@ -10165,7 +10165,7 @@ If any [`meta`](#425-the-meta-element) element element is [inserted into the doc
 
 `theme-color`
 
-The value must be a string that matches the CSS [<color>](https://drafts.csswg.org/css-color/#typedef-color) production, defining a suggested color that user agents should use to customize the display of the page or of the surrounding user interface. For example, a browser might color the page's title bar with the specified value, or use it as a color highlight in a tab bar or task switcher.
+The value must be a string that matches the CSS [\<color>](https://drafts.csswg.org/css-color/#typedef-color) production, defining a suggested color that user agents should use to customize the display of the page or of the surrounding user interface. For example, a browser might color the page's title bar with the specified value, or use it as a color highlight in a tab bar or task switcher.
 
 Within an HTML document, the [`media`](#425-the-meta-element) attribute value must be unique amongst all the [`meta`](#425-the-meta-element) elements with their [`name`](#425-the-meta-element) attribute value set to an [ASCII case-insensitive](infra-spec-whatwg-org.md#47-strings) match for [`theme-color`](#4251-standard-metadata-names).
 
@@ -10600,7 +10600,7 @@ The `title` attribute on [`style`](#426-the-style-element) elements defines [CSS
 
 The [child text content](dom-spec-whatwg-org.md#411-interface-text) of a [`style`](#426-the-style-element) element must be that of a [conformant style sheet](https://drafts.csswg.org/css-syntax/#w3c-conformance-classes).
 
-If a [`style`](#426-the-style-element) element is a descendant of a [`body`](#431-the-body-element) element, then the style sheet given by its [child text content](dom-spec-whatwg-org.md#411-interface-text) must not contain any `@import` rules, and each [style rule](https://drafts.csswg.org/css-syntax/#style-rule) and each [`@scope`](https://drafts.csswg.org/css-cascade-6/#at-ruledef-scope) rule with a [<scope-start>](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start) in it, other than those inside an `@mixin` or `@supports-condition` rule, must be inside an [`@scope`](https://drafts.csswg.org/css-cascade-6/#at-ruledef-scope) rule without a [<scope-start>](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start), e.g., "`@scope { ... }`" or "`@scope to (.x) { ... }`".
+If a [`style`](#426-the-style-element) element is a descendant of a [`body`](#431-the-body-element) element, then the style sheet given by its [child text content](dom-spec-whatwg-org.md#411-interface-text) must not contain any `@import` rules, and each [style rule](https://drafts.csswg.org/css-syntax/#style-rule) and each [`@scope`](https://drafts.csswg.org/css-cascade-6/#at-ruledef-scope) rule with a [\<scope-start>](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start) in it, other than those inside an `@mixin` or `@supports-condition` rule, must be inside an [`@scope`](https://drafts.csswg.org/css-cascade-6/#at-ruledef-scope) rule without a [\<scope-start>](https://drafts.csswg.org/css-cascade-6/#typedef-scope-start), e.g., "`@scope { ... }`" or "`@scope to (.x) { ... }`".
 
 > [!note]
 > The [scoping root](https://drafts.csswg.org/selectors/#scoping-root) of such an [`@scope`](https://drafts.csswg.org/css-cascade-6/#at-ruledef-scope) rule is the [`style`](#426-the-style-element) element's parent, so its style rules can only style the parent and the parent's descendants. Since the [`style`](#426-the-style-element) element has to be the first child of its parent, those descendants come after the [`style`](#426-the-style-element) element. This prevents a [`style`](#426-the-style-element) element in the [`body`](#431-the-body-element) from restyling content that the user agent might already have rendered, other than its parent.
@@ -20226,7 +20226,7 @@ The [`srcset`](#483-the-img-element) and [`sizes`](#483-the-img-element) attribu
 > 
 > The [`sizes`](#483-the-img-element) attribute sets up the layout breakpoints at `30em` and `50em`, and declares the image sizes between these breakpoints to be `100vw`, `50vw`, or `calc(33vw - 100px)`. These sizes do not necessarily have to match up exactly with the actual image width as specified in the CSS.
 > 
-> The user agent will pick a width from the [`sizes`](#483-the-img-element) attribute, using the first item with a [<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition) (the part in parentheses) that evaluates to true, or using the last item (`calc(33vw -
+> The user agent will pick a width from the [`sizes`](#483-the-img-element) attribute, using the first item with a [\<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition) (the part in parentheses) that evaluates to true, or using the last item (`calc(33vw -
 >      100px)`) if they all evaluate to false.
 > 
 > For example, if the [viewport](https://drafts.csswg.org/css2/#viewport) width is `29em`, then `(max-width: 30em)` evaluates to true and `100vw` is used, so the image size, for the purpose of resource selection, is `29em`. If the [viewport](https://drafts.csswg.org/css2/#viewport) width is instead `32em`, then `(max-width: 30em)` evaluates to false, but `(max-width: 50em)` evaluates to true and `50vw` is used, so the image size, for the purpose of resource selection, is `16em` (half the [viewport](https://drafts.csswg.org/css2/#viewport) width). Notice that the slightly wider [viewport](https://drafts.csswg.org/css2/#viewport) results in a smaller image because of the different layout.
@@ -20444,9 +20444,9 @@ A valid source size list is a string that matches the following grammar: [\[CSSV
 <source-size-value> = <length> | auto
 ```
 
-A [<source-size-value>](#48422-sizes-attributes) that is a [<length>](https://drafts.csswg.org/css-values/#lengths) must not be negative, and must not use CSS functions other than the [math functions](https://drafts.csswg.org/css-values/#math-function).
+A [\<source-size-value>](#48422-sizes-attributes) that is a [\<length>](https://drafts.csswg.org/css-values/#lengths) must not be negative, and must not use CSS functions other than the [math functions](https://drafts.csswg.org/css-values/#math-function).
 
-The keyword `auto` is a width that is computed in [parse a sizes attribute](#484311-parsing-a-sizes-attribute). If present, it must be the first entry and the entire [<source-size-list>](#48422-sizes-attributes) value must either be the string "`auto`" ([ASCII case-insensitive](infra-spec-whatwg-org.md#47-strings)) or start with the string "`auto,`" ([ASCII case-insensitive](infra-spec-whatwg-org.md#47-strings)).
+The keyword `auto` is a width that is computed in [parse a sizes attribute](#484311-parsing-a-sizes-attribute). If present, it must be the first entry and the entire [\<source-size-list>](#48422-sizes-attributes) value must either be the string "`auto`" ([ASCII case-insensitive](infra-spec-whatwg-org.md#47-strings)) or start with the string "`auto,`" ([ASCII case-insensitive](infra-spec-whatwg-org.md#47-strings)).
 
 > [!note]
 > If the [`img`](#483-the-img-element) element that initiated the image loading (with the [update the image data](#48435-updating-the-image-data) or [react to environment changes](#484313-reacting-to-environment-changes) algorithms) [allows auto-sizes](#483-the-img-element) and is [being rendered](#151-introduction), then [`auto`](#48422-sizes-attributes) is the [concrete object size](https://drafts.csswg.org/css-images/#concrete-object-size) width. If it [allows auto-sizes](#483-the-img-element) and is not [being rendered](#151-introduction), but its [last auto-sizes width](#4843-processing-model) is not null, then [`auto`](#48422-sizes-attributes) is that width. Otherwise, the [`auto`](#48422-sizes-attributes) value is ignored and the next [source size](#4843-processing-model) is used instead, if any.
@@ -20460,10 +20460,10 @@ The [`auto`](#48422-sizes-attributes) keyword may be specified in the [`sizes`](
 > In addition, it is strongly encouraged to specify dimensions using the [`width`](#4817-dimension-attributes) and [`height`](#4817-dimension-attributes) attributes or with CSS. Without specified dimensions, the image will likely render with 300x150 dimensions because `sizes="auto"` implies `contain-intrinsic-size: 300px
 >   150px` in [the Rendering section](#1542-images).
 
-The [<source-size-value>](#48422-sizes-attributes) gives the intended layout width of the image. The author can specify different widths for different environments with [<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition)s.
+The [\<source-size-value>](#48422-sizes-attributes) gives the intended layout width of the image. The author can specify different widths for different environments with [\<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition)s.
 
 > [!note]
-> Percentages are not allowed in a [<source-size-value>](#48422-sizes-attributes), to avoid confusion about what it would be relative to. The ['vw'](https://drafts.csswg.org/css-values/#vw) unit can be used for sizes relative to the [viewport](https://drafts.csswg.org/css2/#viewport) width.
+> Percentages are not allowed in a [\<source-size-value>](#48422-sizes-attributes), to avoid confusion about what it would be relative to. The ['vw'](https://drafts.csswg.org/css-values/#vw) unit can be used for sizes relative to the [viewport](https://drafts.csswg.org/css2/#viewport) width.
 
 ##### 4.8.4.3 Processing model
 
@@ -20539,7 +20539,7 @@ A source set is an ordered set of zero or more [image sources](#4843-processing-
 
 An image source is a [URL](https://url.spec.whatwg.org/#concept-url), and optionally either a [pixel density descriptor](#48421-srcset-attributes), or a [width descriptor](#48421-srcset-attributes).
 
-A source size is a [<source-size-value>](#48422-sizes-attributes). When a [source size](#4843-processing-model) has a unit relative to the [viewport](https://drafts.csswg.org/css2/#viewport), it must be interpreted relative to the [`img`](#483-the-img-element) element's [node document](dom-spec-whatwg-org.md#44-interface-node)'s [viewport](https://drafts.csswg.org/css2/#viewport). Other units must be interpreted the same as in Media Queries. [\[MQ\]](#references)
+A source size is a [\<source-size-value>](#48422-sizes-attributes). When a [source size](#4843-processing-model) has a unit relative to the [viewport](https://drafts.csswg.org/css2/#viewport), it must be interpreted relative to the [`img`](#483-the-img-element) element's [node document](dom-spec-whatwg-org.md#44-interface-node)'s [viewport](https://drafts.csswg.org/css2/#viewport). Other units must be interpreted the same as in Media Queries. [\[MQ\]](#references)
 
 ---
 
@@ -20966,8 +20966,8 @@ When asked to parse a sizes attribute from an element element, with an [`img`](#
 1. Let unparsed sizes list be the result of [parsing a comma-separated list of component values](https://drafts.csswg.org/css-syntax/#parse-a-comma-separated-list-of-component-values) from the value of element's [sizes attribute](#48422-sizes-attributes) (or the empty string, if the attribute is absent). [\[CSSSYNTAX\]](#references)
 2. Let size be null.
 3. For each unparsed size in unparsed sizes list:
-   1. Remove all consecutive [<whitespace-token>](https://drafts.csswg.org/css-syntax/#typedef-whitespace-token)s from the end of unparsed size. If unparsed size is now empty, then that is a [parse error](#4843-processing-model); [continue](infra-spec-whatwg-org.md#39-iteration).
-   2. If the last [component value](https://drafts.csswg.org/css-syntax/#component-value) in unparsed size is a valid non-negative [<source-size-value>](#48422-sizes-attributes), then set size to its value and remove the [component value](https://drafts.csswg.org/css-syntax/#component-value) from unparsed size. Any CSS function other than the [math functions](https://drafts.csswg.org/css-values/#math-function) is invalid. Otherwise, there is a [parse error](#4843-processing-model); [continue](infra-spec-whatwg-org.md#39-iteration).
+   1. Remove all consecutive [\<whitespace-token>](https://drafts.csswg.org/css-syntax/#typedef-whitespace-token)s from the end of unparsed size. If unparsed size is now empty, then that is a [parse error](#4843-processing-model); [continue](infra-spec-whatwg-org.md#39-iteration).
+   2. If the last [component value](https://drafts.csswg.org/css-syntax/#component-value) in unparsed size is a valid non-negative [\<source-size-value>](#48422-sizes-attributes), then set size to its value and remove the [component value](https://drafts.csswg.org/css-syntax/#component-value) from unparsed size. Any CSS function other than the [math functions](https://drafts.csswg.org/css-values/#math-function) is invalid. Otherwise, there is a [parse error](#4843-processing-model); [continue](infra-spec-whatwg-org.md#39-iteration).
    3. If size is [`auto`](#48422-sizes-attributes), and img is not null, and img [allows auto-sizes](#483-the-img-element):
       1. If img is [being rendered](#151-introduction), then set size to the [concrete object size](https://drafts.csswg.org/css-images/#concrete-object-size) width of img, in [CSS pixels](https://drafts.csswg.org/css-values/#px), and set img's [last auto-sizes width](#4843-processing-model) to size.
       2. Otherwise, if img's [last auto-sizes width](#4843-processing-model) is not null, then set size to img's [last auto-sizes width](#4843-processing-model).
@@ -20975,16 +20975,16 @@ When asked to parse a sizes attribute from an element element, with an [`img`](#
       > [!note]
       > If size is still [`auto`](#48422-sizes-attributes), then it will be ignored.
 
-   4. Remove all consecutive [<whitespace-token>](https://drafts.csswg.org/css-syntax/#typedef-whitespace-token)s from the end of unparsed size. If unparsed size is now empty:
+   4. Remove all consecutive [\<whitespace-token>](https://drafts.csswg.org/css-syntax/#typedef-whitespace-token)s from the end of unparsed size. If unparsed size is now empty:
       1. If this was not the last item in unparsed sizes list, that is a [parse error](#4843-processing-model).
       2. If size is not [`auto`](#48422-sizes-attributes), then return size. Otherwise, continue.
-   5. Parse the remaining [component values](https://drafts.csswg.org/css-syntax/#component-value) in unparsed size as a [<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition). If it does not parse correctly, or it does parse correctly but the [<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition) evaluates to false, [continue](infra-spec-whatwg-org.md#39-iteration). [\[MQ\]](#references)
+   5. Parse the remaining [component values](https://drafts.csswg.org/css-syntax/#component-value) in unparsed size as a [\<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition). If it does not parse correctly, or it does parse correctly but the [\<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition) evaluates to false, [continue](infra-spec-whatwg-org.md#39-iteration). [\[MQ\]](#references)
    6. If size is not [`auto`](#48422-sizes-attributes), then return size. Otherwise, continue.
 
 4. Return `100vw`.
 
 > [!note]
-> It is invalid to use a bare [<source-size-value>](#48422-sizes-attributes) that is a [<length>](https://drafts.csswg.org/css-values/#lengths) (without an accompanying [<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition)) as an entry in the [<source-size-list>](#48422-sizes-attributes) that is not the last entry. However, the parsing algorithm allows it at any point in the [<source-size-list>](#48422-sizes-attributes), and will accept it immediately as the size if the preceding entries in the list weren't used. This is to enable future extensions, and protect against simple author errors such as a final trailing comma. A bare [`auto`](#48422-sizes-attributes) keyword is allowed to have other entries following it to provide a fallback for legacy user agents.
+> It is invalid to use a bare [\<source-size-value>](#48422-sizes-attributes) that is a [\<length>](https://drafts.csswg.org/css-values/#lengths) (without an accompanying [\<media-condition>](https://drafts.csswg.org/mediaqueries/#typedef-media-condition)) as an entry in the [\<source-size-list>](#48422-sizes-attributes) that is not the last entry. However, the parsing algorithm allows it at any point in the [\<source-size-list>](#48422-sizes-attributes), and will accept it immediately as the size if the preceding entries in the list weren't used. This is to enable future extensions, and protect against simple author errors such as a final trailing comma. A bare [`auto`](#48422-sizes-attributes) keyword is allowed to have other entries following it to provide a fallback for legacy user agents.
 
 ###### 4.8.4.3.12 Normalizing the source densities
 
@@ -32662,7 +32662,7 @@ All of which will result in the following inequalities all being true:
 > 
 > Might be rendered as follows:
 > 
-> ![With the <meter> elements rendered as inline green bars of varying lengths.](https://html.spec.whatwg.org/images/sample-meter.png)
+> ![With the \<meter> elements rendered as inline green bars of varying lengths.](https://html.spec.whatwg.org/images/sample-meter.png)
 
 User agents may combine the value of the [`title`](#3261-the-title-attribute) attribute and the other attributes to provide context-sensitive help or inline text detailing the actual values.
 
@@ -35997,7 +35997,7 @@ For [module scripts](#8141-scripts), if the [`async`](#4121-the-script-element) 
 
 This is all summarized in the following schematic diagram:
 
-![With <script>, parsing is interrupted by fetching and execution. With <script defer>, fetching is parallel to parsing and execution takes place after all parsing has finished. And with <script async>, fetching is parallel to parsing but once it finishes parsing is interrupted to execute the script. The story for <script type="module"> is similar to <script defer>, but the dependencies will be fetched as well, and the story for <script type="module" async> is similar to <script async> with the extra dependency fetching.](https://html.spec.whatwg.org/images/asyncdefer.svg)
+![With \<script>, parsing is interrupted by fetching and execution. With \<script defer>, fetching is parallel to parsing and execution takes place after all parsing has finished. And with \<script async>, fetching is parallel to parsing but once it finishes parsing is interrupted to execute the script. The story for \<script type="module"> is similar to \<script defer>, but the dependencies will be fetched as well, and the story for \<script type="module" async> is similar to \<script async> with the extra dependency fetching.](https://html.spec.whatwg.org/images/asyncdefer.svg)
 
 > [!note]
 > The exact processing details for these attributes are, for mostly historical reasons, somewhat non-trivial, involving a number of aspects of HTML. The implementation requirements are therefore by necessity scattered throughout the specification. The algorithms [below](#41211-processing-model) describe the core of this processing, but these algorithms reference and are referenced by the parsing rules for [`script`](#4121-the-script-element) [start](#132644-the-in-head-insertion-mode) and [end](#132648-the-text-insertion-mode) tags in HTML, [in foreign content](#13265-the-rules-for-parsing-tokens-in-foreign-content), and [in XML](#142-parsing-xml-documents), the rules for the [`document.write()`](#843-documentwrite) method, the handling of [scripting](#81-scripting), etc.
@@ -36682,7 +36682,7 @@ When a [`script`](#4121-the-script-element) element contains [script documentati
 > if (script > player) { ... }
 > ```
 > 
-> Doing this also avoids a different pitfall as well: for related historical reasons, the string "<!--" in [classic scripts](#8141-scripts) is actually treated as a line comment start, just like "//".
+> Doing this also avoids a different pitfall as well: for related historical reasons, the string "\<!--" in [classic scripts](#8141-scripts) is actually treated as a line comment start, just like "//".
 
 ##### 4.12.1.4 Inline documentation for external scripts
 
@@ -38307,7 +38307,7 @@ Can be set, to change the directionality. The possible values and their meanings
 
 Returns the current spacing between characters in the text.
 
-Can be set, to change spacing between characters. Values that cannot be parsed as a CSS [<length>](https://drafts.csswg.org/css-values/#lengths) are ignored. The default is "`0px`".
+Can be set, to change spacing between characters. Values that cannot be parsed as a CSS [\<length>](https://drafts.csswg.org/css-values/#lengths) are ignored. The default is "`0px`".
 
 `context.fontKerning [ = value ]`
 
@@ -38347,7 +38347,7 @@ Can be set, to change the text rendering. The possible values and their meanings
 
 Returns the current spacing between words in the text.
 
-Can be set, to change spacing between words. Values that cannot be parsed as a CSS [<length>](https://drafts.csswg.org/css-values/#lengths) are ignored. The default is "`0px`".
+Can be set, to change spacing between words. Values that cannot be parsed as a CSS [\<length>](https://drafts.csswg.org/css-values/#lengths) are ignored. The default is "`0px`".
 
 Objects that implement the [`CanvasTextDrawingStyles`](#41251-the-2d-rendering-context) interface have attributes (defined in this section) that control how text is laid out (rasterized or outlined) by the object. Such objects can also have a font style source object. For [`CanvasRenderingContext2D`](#41251-the-2d-rendering-context) objects, this is the [`canvas`](#4125-the-canvas-element) element given by the value of the context's [`canvas`](#41251-the-2d-rendering-context) attribute. For [`OffscreenCanvasRenderingContext2D`](#412531-the-offscreen-2d-rendering-context) objects, this is the [associated `OffscreenCanvas` object](#412531-the-offscreen-2d-rendering-context).
 
@@ -38429,19 +38429,19 @@ The [`lang`](#412515-text-styles) setter steps are to set [this](https://webidl.
 
 The `direction` IDL attribute, on getting, must return the current value. On setting, the current value must be changed to the new value. When the object implementing the [`CanvasTextDrawingStyles`](#41251-the-2d-rendering-context) interface is created, the [`direction`](#412515-text-styles) attribute must initially have the value "[`inherit`](#412515-text-styles)".
 
-Objects that implement the [`CanvasTextDrawingStyles`](#41251-the-2d-rendering-context) interface have attributes that control the spacing between letters and words. Such objects have associated letter spacing and word spacing values, which are CSS [<length>](https://drafts.csswg.org/css-values/#lengths) values. Initially, both must be the result of [parsing](https://drafts.csswg.org/css-syntax/#parse-grammar) "`0px`" as a CSS [<length>](https://drafts.csswg.org/css-values/#lengths).
+Objects that implement the [`CanvasTextDrawingStyles`](#41251-the-2d-rendering-context) interface have attributes that control the spacing between letters and words. Such objects have associated letter spacing and word spacing values, which are CSS [\<length>](https://drafts.csswg.org/css-values/#lengths) values. Initially, both must be the result of [parsing](https://drafts.csswg.org/css-syntax/#parse-grammar) "`0px`" as a CSS [\<length>](https://drafts.csswg.org/css-values/#lengths).
 
 The `letterSpacing` getter steps are to return the [serialized form](https://drafts.csswg.org/cssom/#serialize-a-css-value) of [this](https://webidl.spec.whatwg.org/#this)'s [letter spacing](#412515-text-styles).
 
 The [`letterSpacing`](#412515-text-styles) setter steps are:
-1. Let parsed be the result of [parsing](https://drafts.csswg.org/css-syntax/#parse-grammar) the given value as a CSS [<length>](https://drafts.csswg.org/css-values/#lengths).
+1. Let parsed be the result of [parsing](https://drafts.csswg.org/css-syntax/#parse-grammar) the given value as a CSS [\<length>](https://drafts.csswg.org/css-values/#lengths).
 2. If parsed is failure, then return.
 3. Set [this](https://webidl.spec.whatwg.org/#this)'s [letter spacing](#412515-text-styles) to parsed.
 
 The `wordSpacing` getter steps are to return the [serialized form](https://drafts.csswg.org/cssom/#serialize-a-css-value) of [this](https://webidl.spec.whatwg.org/#this)'s [word spacing](#412515-text-styles).
 
 The [`wordSpacing`](#412515-text-styles) setter steps are:
-1. Let parsed be the result of [parsing](https://drafts.csswg.org/css-syntax/#parse-grammar) the given value as a CSS [<length>](https://drafts.csswg.org/css-values/#lengths).
+1. Let parsed be the result of [parsing](https://drafts.csswg.org/css-syntax/#parse-grammar) the given value as a CSS [\<length>](https://drafts.csswg.org/css-values/#lengths).
 2. If parsed is failure, then return.
 3. Set [this](https://webidl.spec.whatwg.org/#this)'s [word spacing](#412515-text-styles) to parsed.
 
@@ -40026,7 +40026,7 @@ The current compositing and blending operator value controls how shapes and imag
 The `globalCompositeOperation` getter steps are to return [this](https://webidl.spec.whatwg.org/#this)'s [current compositing and blending operator](#4125117-compositing).
 
 The [`globalCompositeOperation`](#4125117-compositing) setter steps are:
-1. If the given value is not [identical to](infra-spec-whatwg-org.md#47-strings) any of the values that the [<blend-mode>](https://drafts.csswg.org/compositing/#ltblendmodegt) or the [<composite-mode>](https://drafts.csswg.org/compositing/#compositemode) properties are defined to take, then return. [\[COMPOSITE\]](#references)
+1. If the given value is not [identical to](infra-spec-whatwg-org.md#47-strings) any of the values that the [\<blend-mode>](https://drafts.csswg.org/compositing/#ltblendmodegt) or the [\<composite-mode>](https://drafts.csswg.org/compositing/#compositemode) properties are defined to take, then return. [\[COMPOSITE\]](#references)
 2. Otherwise, set [this](https://webidl.spec.whatwg.org/#this)'s [current compositing and blending operator](#4125117-compositing) to the given value.
 
 ###### 4.12.5.1.18 Image smoothing
@@ -40121,7 +40121,7 @@ All drawing operations on an object which implements the [`CanvasFilters`](#4125
 
 Returns the current filter.
 
-Can be set, to change the filter. Values can either be the string "`none`" or a string parseable as a [<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list). Other values are ignored.
+Can be set, to change the filter. Values can either be the string "`none`" or a string parseable as a [\<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list). Other values are ignored.
 
 Such objects have an associated current filter, which is a string. Initially the [current filter](#4125120-filters) is set to the string "`none`". Whenever the value of the [current filter](#4125120-filters) is the string "`none`" filters will be disabled for the context.
 
@@ -40129,7 +40129,7 @@ The [`filter`](#4125120-filters) getter steps are to return [this](https://webid
 
 The [`filter`](#4125120-filters) setter steps are:
 1. If the given value is "`none`", then set [this](https://webidl.spec.whatwg.org/#this)'s [current filter](#4125120-filters) to "`none`" and return.
-2. Let parsedValue be the result of [parsing](https://drafts.csswg.org/css-syntax/#parse-grammar) the given values as a [<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list). If any property-independent style sheet syntax like 'inherit' or 'initial' is present, then this parsing must return failure.
+2. Let parsedValue be the result of [parsing](https://drafts.csswg.org/css-syntax/#parse-grammar) the given values as a [\<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list). If any property-independent style sheet syntax like 'inherit' or 'initial' is present, then this parsing must return failure.
 3. If parsedValue is failure, then return.
 4. Set [this](https://webidl.spec.whatwg.org/#this)'s [current filter](#4125120-filters) to the given value.
 
@@ -40139,11 +40139,11 @@ The [`filter`](#4125120-filters) setter steps are:
 
 Coordinates used in the value of the [current filter](#4125120-filters) are interpreted such that one pixel is equivalent to one SVG user space unit and to one canvas coordinate space unit. Filter coordinates are not affected by the [current transformation matrix](#412518-transformations). The current transformation matrix affects only the input to the filter. Filters are applied in the [output bitmap](#412512-the-canvas-settings)'s coordinate space.
 
-When the value of the [current filter](#4125120-filters) is a string parsable as a [<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list) which defines lengths using percentages or using ['em'](https://drafts.csswg.org/css-values/#em) or ['ex'](https://drafts.csswg.org/css-values/#ex) units, these must be interpreted relative to the [computed value](https://drafts.csswg.org/css-cascade/#computed-value) of the ['font-size'](https://drafts.csswg.org/css-fonts/#font-size-prop) property of the [font style source object](#412515-text-styles) at the time that the attribute is set. If the [computed values](https://drafts.csswg.org/css-cascade/#computed-value) are undefined for a particular case (e.g. because the [font style source object](#412515-text-styles) is not an element or is not [being rendered](#151-introduction)), then the relative keywords must be interpreted relative to the default value of the [`font`](#412515-text-styles) attribute. The 'larger' and 'smaller' keywords are not supported.
+When the value of the [current filter](#4125120-filters) is a string parsable as a [\<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list) which defines lengths using percentages or using ['em'](https://drafts.csswg.org/css-values/#em) or ['ex'](https://drafts.csswg.org/css-values/#ex) units, these must be interpreted relative to the [computed value](https://drafts.csswg.org/css-cascade/#computed-value) of the ['font-size'](https://drafts.csswg.org/css-fonts/#font-size-prop) property of the [font style source object](#412515-text-styles) at the time that the attribute is set. If the [computed values](https://drafts.csswg.org/css-cascade/#computed-value) are undefined for a particular case (e.g. because the [font style source object](#412515-text-styles) is not an element or is not [being rendered](#151-introduction)), then the relative keywords must be interpreted relative to the default value of the [`font`](#412515-text-styles) attribute. The 'larger' and 'smaller' keywords are not supported.
 
-If the value of the [current filter](#4125120-filters) is a string parseable as a [<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list) with a reference to an SVG filter in the same document, and this SVG filter changes, then the changed filter is used for the next draw operation.
+If the value of the [current filter](#4125120-filters) is a string parseable as a [\<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list) with a reference to an SVG filter in the same document, and this SVG filter changes, then the changed filter is used for the next draw operation.
 
-If the value of the [current filter](#4125120-filters) is a string parseable as a [<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list) with a reference to an SVG filter in an external resource document and that document is not loaded when a drawing operation is invoked, then the drawing operation must proceed with no filtering.
+If the value of the [current filter](#4125120-filters) is a string parseable as a [\<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list) with a reference to an SVG filter in an external resource document and that document is not loaded when a drawing operation is invoked, then the drawing operation must proceed with no filtering.
 
 ###### 4.12.5.1.21 Working with externally-defined SVG filters
 
@@ -40161,7 +40161,7 @@ When a shape or image is painted, user agents must follow these steps, in the or
    > There do not exist any inputs to a 2D context for which the color space is undefined. The color space for CSS colors is defined in CSS Color. The color space for images that specify no color profile information is ['srgb'](https://drafts.csswg.org/css-color/#valdef-color-srgb), as specified in the [Color Spaces of Untagged Colors](https://drafts.csswg.org/css-color/#untagged) section of CSS Color. [\[CSSCOLOR\]](#references)
 
 3. Multiply the alpha component of every pixel in A by [`global alpha`](#4125117-compositing).
-4. When the [current filter](#4125120-filters) is set to a value other than "`none`" and all the externally-defined filters it references, if any, are in documents that are currently loaded, then use image A as the input to the [current filter](#4125120-filters), creating image B. If the [current filter](#4125120-filters) is a string parseable as a [<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list), then draw using the [current filter](#4125120-filters) in the same manner as SVG.
+4. When the [current filter](#4125120-filters) is set to a value other than "`none`" and all the externally-defined filters it references, if any, are in documents that are currently loaded, then use image A as the input to the [current filter](#4125120-filters), creating image B. If the [current filter](#4125120-filters) is a string parseable as a [\<filter-value-list>](https://drafts.csswg.org/filter-effects/#typedef-filter-value-list), then draw using the [current filter](#4125120-filters) in the same manner as SVG.
 
    Otherwise, let B be an alias for A.
 
@@ -41970,7 +41970,7 @@ All elements have an associated custom element reaction queue, initially empty. 
 
 This is all summarized in the following schematic diagram:
 
-![A custom element reactions stack consists of a stack of element queues. Zooming in on a particular queue, we see that it contains a number of elements (in our example, <x-a>, then <x-b>, then <x-c>). Any particular element in the queue then has a custom element reaction queue. Zooming in on the custom element reaction queue, we see that it contains a variety of queued-up reactions (in our example, upgrade, then attribute changed, then another attribute changed, then connected).](https://html.spec.whatwg.org/images/custom-element-reactions.svg)
+![A custom element reactions stack consists of a stack of element queues. Zooming in on a particular queue, we see that it contains a number of elements (in our example, \<x-a>, then \<x-b>, then \<x-c>). Any particular element in the queue then has a custom element reaction queue. Zooming in on the custom element reaction queue, we see that it contains a variety of queued-up reactions (in our example, upgrade, then attribute changed, then another attribute changed, then connected).](https://html.spec.whatwg.org/images/custom-element-reactions.svg)
 
 To enqueue an element on the appropriate element queue, given an element element, run the following steps:
 1. Let reactionsStack be element's [relevant agent](#8121-integration-with-the-javascript-agent-formalism)'s [custom element reactions stack](#4136-custom-element-reactions).
@@ -51122,7 +51122,7 @@ To update the navigation API entries for a same-document navigation given a [`Na
 5. Otherwise, if navigationType is "[`push`](#7263-core-infrastructure)":
    1. Set navigation's [current entry index](#7263-core-infrastructure) to navigation's [current entry index](#7263-core-infrastructure) + 1.
    2. Let i be navigation's [current entry index](#7263-core-infrastructure).
-   3. [While](infra-spec-whatwg-org.md#39-iteration) i < navigation's [entry list](#7263-core-infrastructure)'s [size](infra-spec-whatwg-org.md#51-lists):
+   3. [While](infra-spec-whatwg-org.md#39-iteration) i \< navigation's [entry list](#7263-core-infrastructure)'s [size](infra-spec-whatwg-org.md#51-lists):
       1. [Append](infra-spec-whatwg-org.md#51-lists) navigation's [entry list](#7263-core-infrastructure)\[i\] to disposedNHEs.
       2. Set i to i + 1.
    4. [Remove](infra-spec-whatwg-org.md#51-lists) all items in disposedNHEs from navigation's [entry list](#7263-core-infrastructure).
@@ -54003,7 +54003,7 @@ To get session history entries for the navigation API of a [navigable](#731-navi
    2. [Prepend](infra-spec-whatwg-org.md#51-lists) rawEntries\[i\] to entriesForNavigationAPI.
    3. Set i to i − 1.
 8. Set i to startingIndex + 1.
-9. While i < rawEntries's [size](infra-spec-whatwg-org.md#51-lists):
+9. While i \< rawEntries's [size](infra-spec-whatwg-org.md#51-lists):
    1. If rawEntries\[i\]'s [document state](#7411-session-history-entries)'s [origin](#7412-document-state) is not [same origin](#711-origins) with startingOrigin, then [break](infra-spec-whatwg-org.md#39-iteration).
    2. [Append](infra-spec-whatwg-org.md#51-lists) rawEntries\[i\] to entriesForNavigationAPI.
    3. Set i to i + 1.
@@ -60765,7 +60765,7 @@ Putting this all together, we can provide a template for a typical algorithm tha
 > 
 > (On these last two points, see also [whatwg/webidl issue #135](https://github.com/whatwg/webidl/issues/135) and [whatwg/webidl issue #371](https://github.com/whatwg/webidl/issues/371), where we are still mulling over the subtleties of the above promise-resolution pattern.)
 > 
-> Another thing to note is that, in the event this algorithm was called from a Web IDL-specified operation taking a `sequence`<[`USVString`](https://webidl.spec.whatwg.org/#idl-USVString)>, there was an automatic conversion from [realm](https://tc39.es/ecma262/#sec-code-realms)-specific JavaScript objects provided by the author as input, into the realm-agnostic `sequence`<[`USVString`](https://webidl.spec.whatwg.org/#idl-USVString)> Web IDL type, which we then treat as a [list](infra-spec-whatwg-org.md#51-lists) of [scalar value strings](infra-spec-whatwg-org.md#47-strings). So depending on how your specification is structured, there may be other implicit steps happening on the main [event loop](#8171-definitions) that play a part in this whole process of getting you ready to go [in parallel](#211-parallelism).
+> Another thing to note is that, in the event this algorithm was called from a Web IDL-specified operation taking a `sequence`\<[`USVString`](https://webidl.spec.whatwg.org/#idl-USVString)>, there was an automatic conversion from [realm](https://tc39.es/ecma262/#sec-code-realms)-specific JavaScript objects provided by the author as input, into the realm-agnostic `sequence`\<[`USVString`](https://webidl.spec.whatwg.org/#idl-USVString)> Web IDL type, which we then treat as a [list](infra-spec-whatwg-org.md#51-lists) of [scalar value strings](infra-spec-whatwg-org.md#47-strings). So depending on how your specification is structured, there may be other implicit steps happening on the main [event loop](#8171-definitions) that play a part in this whole process of getting you ready to go [in parallel](#211-parallelism).
 
 #### 8.1.8 Events
 
@@ -63898,7 +63898,7 @@ The [`PluginArray`](#81016-pdf-viewing-support) interface [supports indexed prop
 
 The [`PluginArray`](#81016-pdf-viewing-support) interface's `item(index)` method steps are:
 1. Let plugins be [this](https://webidl.spec.whatwg.org/#this)'s [relevant global object](#81334-relevant)'s [PDF viewer plugin objects](#81016-pdf-viewing-support).
-2. If index < plugins's [size](infra-spec-whatwg-org.md#51-lists), then return plugins\[index\].
+2. If index \< plugins's [size](infra-spec-whatwg-org.md#51-lists), then return plugins\[index\].
 3. Return null.
 
 The [`PluginArray`](#81016-pdf-viewing-support) interface's `length` getter steps are to return [this](https://webidl.spec.whatwg.org/#this)'s [relevant global object](#81334-relevant)'s [PDF viewer plugin objects](#81016-pdf-viewing-support)'s [size](infra-spec-whatwg-org.md#51-lists).
@@ -63917,7 +63917,7 @@ The [`MimeTypeArray`](#81016-pdf-viewing-support) interface [supports indexed pr
 
 The [`MimeTypeArray`](#81016-pdf-viewing-support) interface's `item(index)` method steps are:
 1. Let mimeTypes be [this](https://webidl.spec.whatwg.org/#this)'s [relevant global object](#81334-relevant)'s [PDF viewer mime type objects](#81016-pdf-viewing-support).
-2. If index < mimeTypes's [size](infra-spec-whatwg-org.md#51-lists), then return mimeTypes\[index\].
+2. If index \< mimeTypes's [size](infra-spec-whatwg-org.md#51-lists), then return mimeTypes\[index\].
 3. Return null.
 
 The [`MimeTypeArray`](#81016-pdf-viewing-support) interface's `length` getter steps are to return [this](https://webidl.spec.whatwg.org/#this)'s [relevant global object](#81334-relevant)'s [PDF viewer mime type objects](#81016-pdf-viewing-support)'s [size](infra-spec-whatwg-org.md#51-lists).
@@ -63942,7 +63942,7 @@ The [`Plugin`](#81016-pdf-viewing-support) interface [supports indexed propertie
 
 The [`Plugin`](#81016-pdf-viewing-support) interface's `item(index)` method steps are:
 1. Let mimeTypes be [this](https://webidl.spec.whatwg.org/#this)'s [relevant global object](#81334-relevant)'s [PDF viewer mime type objects](#81016-pdf-viewing-support).
-2. If index < mimeTypes's [size](infra-spec-whatwg-org.md#51-lists), then return mimeTypes\[index\].
+2. If index \< mimeTypes's [size](infra-spec-whatwg-org.md#51-lists), then return mimeTypes\[index\].
 3. Return null.
 
 The [`Plugin`](#81016-pdf-viewing-support) interface's `length` getter steps are to return [this](https://webidl.spec.whatwg.org/#this)'s [relevant global object](#81334-relevant)'s [PDF viewer mime type objects](#81016-pdf-viewing-support)'s [size](infra-spec-whatwg-org.md#51-lists).
@@ -69100,11 +69100,11 @@ When an algorithm requires a user agent to prescan a byte stream to determine it
 1. Let position be a pointer to a byte in the input byte stream, initially pointing at the first byte.
 2. Prescan for UTF-16 XML declarations: If position points to:
 
-   A sequence of bytes starting with: 0x3C, 0x0, 0x3F, 0x0, 0x78, 0x0 (case-sensitive UTF-16 little-endian '<?x')
+   A sequence of bytes starting with: 0x3C, 0x0, 0x3F, 0x0, 0x78, 0x0 (case-sensitive UTF-16 little-endian '\<?x')
 
    Return [UTF-16LE](https://encoding.spec.whatwg.org/#utf-16le).
 
-   A sequence of bytes starting with: 0x0, 0x3C, 0x0, 0x3F, 0x0, 0x78 (case-sensitive UTF-16 big-endian '<?x')
+   A sequence of bytes starting with: 0x0, 0x3C, 0x0, 0x3F, 0x0, 0x78 (case-sensitive UTF-16 big-endian '\<?x')
 
    Return [UTF-16BE](https://encoding.spec.whatwg.org/#utf-16be).
 
@@ -69115,9 +69115,9 @@ When an algorithm requires a user agent to prescan a byte stream to determine it
 
    A sequence of bytes starting with: 0x3C 0x21 0x2D 0x2D (\``<!--`\`)
 
-   Advance the position pointer so that it points at the first 0x3E byte which is preceded by two 0x2D bytes (i.e. at the end of an ASCII '-->' sequence) and comes after the 0x3C byte that was found. (The two 0x2D bytes can be the same as those in the '<!--' sequence.)
+   Advance the position pointer so that it points at the first 0x3E byte which is preceded by two 0x2D bytes (i.e. at the end of an ASCII '-->' sequence) and comes after the 0x3C byte that was found. (The two 0x2D bytes can be the same as those in the '\<!--' sequence.)
 
-   A sequence of bytes starting with: 0x3C, 0x4D or 0x6D, 0x45 or 0x65, 0x54 or 0x74, 0x41 or 0x61, and one of 0x09, 0x0A, 0x0C, 0x0D, 0x20, 0x2F (case-insensitive ASCII '<meta' followed by a space or slash)
+   A sequence of bytes starting with: 0x3C, 0x4D or 0x6D, 0x45 or 0x65, 0x54 or 0x74, 0x41 or 0x61, and one of 0x09, 0x0A, 0x0C, 0x0D, 0x20, 0x2F (case-insensitive ASCII '\<meta' followed by a space or slash)
    1. Advance the position pointer so that it points at the next 0x09, 0x0A, 0x0C, 0x0D, 0x20, or 0x2F byte (the one in sequence of characters matched above).
    2. Let attribute list be an empty list of strings.
    3. Let got pragma be false.
@@ -73961,7 +73961,7 @@ If the tool has no way to convey out-of-band information, then the tool may drop
 
 This section examines some erroneous markup and discusses how the [HTML parser](#132-parsing-html-documents) handles these cases.
 
-##### 13.2.10.1 Misnested tags: <b><i></b></i>
+##### 13.2.10.1 Misnested tags: \<b>\<i>\</b>\</i>
 
 *This section is non-normative.*
 
@@ -74000,7 +74000,7 @@ The next token is a character ("4"), triggers the [reconstruction of the active 
         - [`#text`](dom-spec-whatwg-org.md#411-interface-text): 4
       - [`#text`](dom-spec-whatwg-org.md#411-interface-text): 5
 
-##### 13.2.10.2 Misnested tags: <b><p></b></p>
+##### 13.2.10.2 Misnested tags: \<b>\<p>\</b>\</p>
 
 *This section is non-normative.*
 
@@ -75658,11 +75658,11 @@ This table lists the [character reference](#1314-character-references) names tha
 | `lsquor;` | U+0201A | ‚ |
 | `Lstrok;` | U+00141 | Ł |
 | `lstrok;` | U+00142 | ł |
-| `LT;` | U+0003C | < |
-| `LT` | U+0003C | < |
+| `LT;` | U+0003C | \< |
+| `LT` | U+0003C | \< |
 | `Lt;` | U+0226A | ≪ |
-| `lt;` | U+0003C | < |
-| `lt` | U+0003C | < |
+| `lt;` | U+0003C | \< |
+| `lt` | U+0003C | \< |
 | `ltcc;` | U+02AA6 | ⪦ |
 | `ltcir;` | U+02A79 | ⩹ |
 | `ltdot;` | U+022D6 | ⋖ |
@@ -80184,7 +80184,7 @@ Macintosh file type code(s):
 
 Person & email address to contact for further information:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Intended usage:
 
@@ -80196,7 +80196,7 @@ No restrictions apply.
 
 Author:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Change controller:
 
@@ -80259,7 +80259,7 @@ No specific Macintosh file type codes are recommended for this type.
 
 Person & email address to contact for further information:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Intended usage:
 
@@ -80271,7 +80271,7 @@ No restrictions apply.
 
 Author:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Change controller:
 
@@ -80335,7 +80335,7 @@ Macintosh file type code(s):
 
 Person & email address to contact for further information:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Intended usage:
 
@@ -80347,7 +80347,7 @@ No restrictions apply.
 
 Author:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Change controller:
 
@@ -80413,7 +80413,7 @@ No specific Macintosh file type codes are recommended for this type.
 
 Person & email address to contact for further information:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Intended usage:
 
@@ -80425,7 +80425,7 @@ Only intended for use with HTTP POST requests generated as part of a web browser
 
 Author:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Change controller:
 
@@ -80489,7 +80489,7 @@ Same as for [`application/json`](#mime-types) [\[JSON\]](#references)
 
 Person & email address to contact for further information:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Intended usage:
 
@@ -80501,7 +80501,7 @@ No restrictions apply.
 
 Author:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Change controller:
 
@@ -80565,7 +80565,7 @@ Same as for [`application/json`](#mime-types) [\[JSON\]](#references)
 
 Person & email address to contact for further information:
 
-Domenic Denicola <d@domenic.me>
+Domenic Denicola \<d@domenic.me>
 
 Intended usage:
 
@@ -80577,7 +80577,7 @@ No restrictions apply.
 
 Author:
 
-Domenic Denicola <d@domenic.me>
+Domenic Denicola \<d@domenic.me>
 
 Change controller:
 
@@ -80647,7 +80647,7 @@ No specific Macintosh file type codes are recommended for this type.
 
 Person & email address to contact for further information:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Intended usage:
 
@@ -80659,7 +80659,7 @@ This format is only expected to be used by dynamic open-ended streams served usi
 
 Author:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Change controller:
 
@@ -80705,11 +80705,11 @@ Any web page is able to register a handler for all "`web+`" schemes. As such, th
 
 Contact:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 Change controller:
 
-Ian Hickson <ian@hixie.ch>
+Ian Hickson \<ian@hixie.ch>
 
 References:
 
@@ -80898,7 +80898,7 @@ List of attributes (excluding event handler content attributes)
 | `cite` | [`blockquote`](#444-the-blockquote-element); [`del`](#473-attributes-common-to-ins-and-del-elements); [`ins`](#473-attributes-common-to-ins-and-del-elements); [`q`](#457-the-q-element) | Link to the source of the quotation or more information about the edit | [Valid URL potentially surrounded by spaces](#241-terminology) |
 | `class` | [HTML elements](#326-global-attributes) | Classes to which the element belongs | [Set of space-separated tokens](#237-space-separated-tokens) |
 | `closedby` | [`dialog`](#4114-the-dialog-element) | Which user actions will close the dialog | "[`any`](#4114-the-dialog-element)"; "[`closerequest`](#4114-the-dialog-element)"; "[`none`](#4114-the-dialog-element)"; |
-| `color` | [`link`](#424-the-link-element) | Color to use when customizing a site's icon (for [`rel`](#424-the-link-element)="`mask-icon`") | CSS [<color>](https://drafts.csswg.org/css-color/#typedef-color) |
+| `color` | [`link`](#424-the-link-element) | Color to use when customizing a site's icon (for [`rel`](#424-the-link-element)="`mask-icon`") | CSS [\<color>](https://drafts.csswg.org/css-color/#typedef-color) |
 | `colorspace` | [`input`](#4105114-color-state-typecolor) | The color space of the serialized color | "[`limited-srgb`](#4105114-color-state-typecolor)"; "[`display-p3`](#4105114-color-state-typecolor)" |
 | `cols` | [`textarea`](#41011-the-textarea-element) | Maximum number of characters per line | [Valid non-negative integer](#2342-non-negative-integers) greater than zero |
 | `colspan` | [`td`](#4911-attributes-common-to-td-and-th-elements); [`th`](#4911-attributes-common-to-td-and-th-elements) | Number of columns that the cell is to span | [Valid non-negative integer](#2342-non-negative-integers) greater than zero |
